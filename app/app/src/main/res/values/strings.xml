@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GameForge Sprite</string>
+    <string name="status_ready">준비 — ChatGPT 로그인 후 [생성]을 누르세요</string>
+    <string name="generate">생성</string>
+</resources>

@@ -1,0 +1,7 @@
+forge/work/
+__pycache__/
+.pytest_cache/
+app/.gradle/
+app/build/
+app/app/build/
+app/local.properties

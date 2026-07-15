@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>GameForge 러너 v0.1</title>
+<style>
+  body { margin:0; background:#1a1c2c; display:flex; flex-direction:column;
+         align-items:center; font-family:sans-serif; color:#eee; }
+  h1 { font-size:16px; margin:12px 0 8px; }
+  #wrap { position:relative; }
+  canvas { background:#7ec0ee; image-rendering:pixelated; }
+  #error-overlay { display:none; position:absolute; inset:0; background:rgba(20,0,0,.88);
+    color:#ff9a9a; padding:24px; white-space:pre-wrap; font:14px/1.6 monospace; }
+  #feel-panel { margin:10px 0; display:flex; gap:14px; font-size:13px; }
+  #feel-panel label { user-select:none; cursor:pointer; }
+</style>
+</head>
+<body>
+<h1>GameForge 러너 v0.1 — 스페이스/탭·클릭 = 점프</h1>
+<div id="wrap">
+  <canvas id="game" width="800" height="450"></canvas>
+  <div id="error-overlay" role="alert" aria-live="assertive"></div>
+</div>
+<div id="feel-panel"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
